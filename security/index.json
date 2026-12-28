@@ -13,6 +13,103 @@
     "score": 4.1,
     "checks": {
      "CI-Tests": -1,
+     "Code-Review": 0,
+     "Token-Permissions": 0,
+     "Security-Policy": 10,
+     "Packaging": -1,
+     "Maintained": 0,
+     "Dangerous-Workflow": 10,
+     "Binary-Artifacts": 7,
+     "SAST": 10,
+     "Pinned-Dependencies": 10,
+     "CII-Best-Practices": 0,
+     "Signed-Releases": 0,
+     "Dependency-Update-Tool": 0,
+     "License": 10,
+     "Fuzzing": 0,
+     "Branch-Protection": 0,
+     "Contributors": 0,
+     "Vulnerabilities": 10
+    }
+   },
+   "summary": "OpenSSF Scorecard 4.1/10",
+   "date": "2026-12-28T15:29:21Z",
+   "analysis_date": "2026-12-28T15:29:21Z",
+   "report_url": "https://scorecard.dev/viewer/?uri=github.com/Milkymoomoo/Fully-Local-Agentic-Assistant",
+   "run_url": "https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant/actions/runs/52315413878",
+   "note": "",
+   "file": "history/0.1.6/scorecard-2026-12-28T152921Z.json"
+  },
+  {
+   "version": "0.1.6",
+   "commit": "74507f7e73b2a2ad38a8c8d8dace4c5e716f0330",
+   "scan": "osv",
+   "asset": "source code",
+   "sha256": "",
+   "status": "pass",
+   "stats": {
+    "vulnerabilities": 0,
+    "high_or_critical": 0,
+    "affected_packages": 0
+   },
+   "summary": "0 known vulnerabilities in 0 packages (0 high/critical)",
+   "date": "2026-12-28T15:29:21Z",
+   "analysis_date": "2026-12-28T15:29:20Z",
+   "report_url": "https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant/actions/runs/52315413878",
+   "run_url": "https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant/actions/runs/52315413878",
+   "note": "",
+   "file": "history/0.1.6/osv-2026-12-28T152921Z.json"
+  },
+  {
+   "version": "0.1.6",
+   "commit": "74507f7e73b2a2ad38a8c8d8dace4c5e716f0330",
+   "scan": "gitleaks",
+   "asset": "source code",
+   "sha256": "",
+   "status": "fail",
+   "stats": {
+    "findings": 1,
+    "rules": 1
+   },
+   "summary": "1 possible secrets found",
+   "date": "2026-12-28T15:29:21Z",
+   "analysis_date": "2026-12-28T15:29:20Z",
+   "report_url": "https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant/actions/runs/52315413878",
+   "run_url": "https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant/actions/runs/52315413878",
+   "note": "",
+   "file": "history/0.1.6/gitleaks-2026-12-28T152921Z.json"
+  },
+  {
+   "version": "0.1.6",
+   "commit": "74507f7e73b2a2ad38a8c8d8dace4c5e716f0330",
+   "scan": "codeql",
+   "asset": "source code",
+   "sha256": "",
+   "status": "warn",
+   "stats": {
+    "error": 0,
+    "warning": 13,
+    "note": 0
+   },
+   "summary": "0 errors, 13 warnings, 0 notes (cpp, java)",
+   "date": "2026-12-28T15:29:21Z",
+   "analysis_date": "2026-12-28T15:29:20Z",
+   "report_url": "https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant/actions/runs/52315413878",
+   "run_url": "https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant/actions/runs/52315413878",
+   "note": "",
+   "file": "history/0.1.6/codeql-2026-12-28T152921Z.json"
+  },
+  {
+   "version": "0.1.6",
+   "commit": "74507f7e73b2a2ad38a8c8d8dace4c5e716f0330",
+   "scan": "scorecard",
+   "asset": "source code",
+   "sha256": "",
+   "status": "warn",
+   "stats": {
+    "score": 4.1,
+    "checks": {
+     "CI-Tests": -1,
      "Maintained": 0,
      "Code-Review": 0,
      "Security-Policy": 10,
@@ -1732,9 +1829,9 @@
    "commit": "74507f7e73b2a2ad38a8c8d8dace4c5e716f0330",
    "first_seen": "2026-11-19T21:34:08Z",
    "release_url": "https://github.com/Milkymoomoo/Fully-Local-Agentic-Assistant/releases/tag/v0.1.6",
-   "last_scan": "2026-12-21T14:09:32Z"
+   "last_scan": "2026-12-28T15:29:21Z"
   }
  },
  "pending": [],
- "updated": "2026-12-28T06:20:16Z"
+ "updated": "2026-12-28T15:29:21Z"
 }
